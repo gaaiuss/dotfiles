@@ -1,0 +1,13 @@
+[StreamInputs]
+inputDevice=alsa_input.pci-0000_0b_00.4.analog-stereo
+plugins=rnnoise#0
+visiblePage=pluginsPage
+visiblePlugin=rnnoise#0
+
+[StreamOutputs]
+outputDevice=bluez_output.0C_AE_BD_61_CB_3A.1
+
+[Window]
+autostartOnLogin=true
+noWindowAfterStarting=true
+visiblePage=inputPage

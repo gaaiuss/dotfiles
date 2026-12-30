@@ -1,0 +1,56 @@
+    OpenRGB v1.1
+    Commit:  from 
+    Launched: 20261228_133256
+====================================================================================================
+
+[1         ][Info   ][ProfileManager] Found file: gaaiuss.json attempting to validate header
+[3         ][Info   ][ProfileManager] Found file: gaaiuss.json attempting to validate header
+[4         ][Info   ][NetworkClient] Connection attempt failed
+[56        ][Info   ]------------------------------------------------------
+[56        ][Info   ]|               Start device detection               |
+[56        ][Info   ]------------------------------------------------------
+[68        ][Info   ]------------------------------------------------------
+[68        ][Info   ]|             Detecting I2C interfaces               |
+[68        ][Info   ]------------------------------------------------------
+[68        ][Info   ][DetectionManager] Registering I2C interface: AMDGPU SMU 0 (/dev/i2c-3) Device 1002:73FF Subsystem: 1849:5217
+[68        ][Info   ][DetectionManager] Registering I2C interface: AMDGPU DM aux hw bus 1 (/dev/i2c-10) Device 1002:73FF Subsystem: 1849:5217
+[68        ][Info   ][DetectionManager] Registering I2C interface: SMBus PIIX4 adapter port 2 at 0b00 (/dev/i2c-1) Device 1022:790B Subsystem: 1043:87C0
+[68        ][Info   ][DetectionManager] Registering I2C interface: AMDGPU DM i2c hw bus 3 (/dev/i2c-8) Device 1002:73FF Subsystem: 1849:5217
+[68        ][Info   ][DetectionManager] Registering I2C interface: AMDGPU DM i2c hw bus 1 (/dev/i2c-6) Device 1002:73FF Subsystem: 1849:5217
+[68        ][Info   ][DetectionManager] Registering I2C interface: AMDGPU SMU 1 (/dev/i2c-4) Device 1002:73FF Subsystem: 1849:5217
+[68        ][Info   ][DetectionManager] Registering I2C interface: AMDGPU DM aux hw bus 2 (/dev/i2c-11) Device 1002:73FF Subsystem: 1849:5217
+[68        ][Info   ][DetectionManager] Registering I2C interface: SMBus PIIX4 adapter port 1 at 0b20 (/dev/i2c-2) Device 1022:790B Subsystem: 1043:87C0
+[68        ][Info   ][DetectionManager] Registering I2C interface: SMBus PIIX4 adapter port 0 at 0b00 (/dev/i2c-0) Device 1022:790B Subsystem: 1043:87C0
+[68        ][Info   ][DetectionManager] Registering I2C interface: AMDGPU DM aux hw bus 0 (/dev/i2c-9) Device 1002:73FF Subsystem: 1849:5217
+[68        ][Info   ][DetectionManager] Registering I2C interface: AMDGPU DM i2c hw bus 2 (/dev/i2c-7) Device 1002:73FF Subsystem: 1849:5217
+[68        ][Info   ][DetectionManager] Registering I2C interface: AMDGPU DM i2c hw bus 0 (/dev/i2c-5) Device 1002:73FF Subsystem: 1849:5217
+[68        ][Info   ]------------------------------------------------------
+[68        ][Info   ]|               Detecting I2C devices                |
+[68        ][Info   ]------------------------------------------------------
+[754       ][Info   ]------------------------------------------------------
+[754       ][Info   ]|            Detecting I2C DRAM modules              |
+[754       ][Info   ]------------------------------------------------------
+[1640      ][Info   ][DetectionManager] Detected occupied slot 1, bus 8, type DDR4
+[2925      ][Info   ][DetectionManager] Detected occupied slot 2, bus 8, type DDR4
+[4724      ][Info   ][DetectionManager] Detected occupied slot 3, bus 8, type DDR4
+[7037      ][Info   ][DetectionManager] Detected occupied slot 4, bus 8, type DDR4
+[7573      ][Info   ]------------------------------------------------------
+[7573      ][Info   ]|               Detecting I2C PCI devices            |
+[7573      ][Info   ]------------------------------------------------------
+[7575      ][Info   ]------------------------------------------------------
+[7575      ][Info   ]|               Detecting HID devices                |
+[7575      ][Info   ]------------------------------------------------------
+[7653      ][Info   ][DetectionManager] Registering RGB controller ASUS TUF GAMING B550M-PLUS
+[7657      ][Info   ][DetectionManager] Registering RGB controller HyperX Pulsefire Core
+[7658      ][Info   ]------------------------------------------------------
+[7658      ][Info   ]|            Detecting libusb HID devices            |
+[7658      ][Info   ]------------------------------------------------------
+[7732      ][Info   ]------------------------------------------------------
+[7732      ][Info   ]|              Detecting other devices               |
+[7732      ][Info   ]------------------------------------------------------
+[7749      ][Info   ]------------------------------------------------------
+[7749      ][Info   ]|                Detection completed                 |
+[7749      ][Info   ]------------------------------------------------------
+[7749      ][Info   ][ProfileManager] Loading open_profile: gaaiuss
+[73544     ][Info   ][ProfileManager] Loading exit_profile: gaaiuss
+[73805     ][Info   ][DetectionManager] Cleaning up detected devices
